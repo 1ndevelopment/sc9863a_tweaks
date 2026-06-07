@@ -1,0 +1,6 @@
+id=sc9863a_tweaks
+name=SC9863A Device Tweaks
+version=v1.0
+versionCode=1
+author=1ndevelopment
+description=Unisoc SC9863A persistent runtime tweaks: uscfreq down_rate_limit and page-cluster
